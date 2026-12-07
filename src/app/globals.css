@@ -5,14 +5,67 @@
   --foreground: #171717;
 }
 
+@font-face {
+  font-family: "Habibi";
+  src: url("/public/fonts/Habibi-Regular.ttf") format("truetype");
+  font-display: swap;
+  /* font-style: normal; */
+}
+
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/Nunito-Regular.ttf") format("truetype");
+  font-display: swap;
+  /* font-style: normal; */
+}
+
+@font-face {
+  font-family: "NunitoSans";
+  src: url("/fonts/NunitoSans-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
 @theme inline {
-  --color-primary: #0ea5e9; /* sky blue */
-  --color-secondary: #0284c7; /* deep blue */
+  --font-primary: "Nunito", sans-serif;
+  --font-primary2: "NunitoSans", sans-serif;
+  --font-secondary: "Habibi", serif;
+
+  --color-primary: #0263c0;
+  --color-secondary: #025eac;
   --color-accent: #22d3ee; /* aqua */
   --color-dark: #0f172a;
   --color-light: #f8fafc;
 }
 
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 125s linear infinite;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
 }

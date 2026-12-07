@@ -1,18 +1,19 @@
 export default function Leadership() {
   return (
-    <section id="leadership" className="py-10 md:py-25 bg-plant-green">
+    <section
+      id="leadership"
+      className="py-10 md:py-25 bg-light px-4 text-center"
+    >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
-        <h2 className="text-3xl font-primary mb-12 font-bold text-center text-orange-custom underline">
+        <h2 className="text-3xl font-bold text-primary font-secondary border-b-2 border-accent inline-block mb-8">
           Leadership
         </h2>
 
         <div className="mb-8">
-          <p className="font-primary text-base md:text-lg text-dark text-center lg:text-left">
-            Enssy Enterprises is anchored in strong governance, ethical
-            leadership, and community-centered development. The organization’s
-            identity, values, and long-term vision are rooted in the founding
-            leadership of Agnes Nessy Akinyi Otieno, whose principles continue
-            to guide strategic direction and institutional culture.
+          <p className="font-primary text-base md:text-lg text-dark text-center ">
+            Winklink Water Solutions is guided by a leadership team committed to
+            improving water quality and access across Kenya and the wider East
+            African region.
           </p>
         </div>
         <div className="space-y-2 md:space-y-4">
@@ -27,31 +28,21 @@ export default function Leadership() {
             <div className="text-center lg:text-left max-w-3xl">
               <div className="border-b-2 border-orange-custom inline-block pb-1 mb-4">
                 <h3 className="text-xl font-primary font-semibold text-dark">
-                  Jack Okomo
+                  Charles Munala
                 </h3>
                 <h4 className="font-primary font-semibold text-dark">
                   CEO & Founder
                 </h4>
               </div>
               <p className="text-dark font-primary leading-relaxed text-[15px] md:text-base">
-                Jack Okomo is the Founder and Project Lead of Enssy Enterprises.
-                He is an experienced agribusiness consultant and community
-                development practitioner with expertise in climate-smart
-                agriculture, agroecology, and food systems transformation. He
-                has led initiatives in climate-resilient farming, ecosystem
-                restoration, waste valorization (BSF technology), and indigenous
-                knowledge integration, while also contributing to regional and
-                national food policy dialogues. Jack previously contributed to
-                the 2013 UNIDO green technology study (
-                <a
-                  href="https://www.unido.org/sites/default/files/2015-10/EE_africa_0.pdf"
-                  target="_blank"
-                  className="text-orange-custom italic underline"
-                >
-                  please also see
-                </a>
-                ) and continues to champion community-driven solutions for
-                resilience, peace, and sustainable development.
+                Charles Munala leads Winklink Water Solutions with a clear
+                vision to deliver reliable and sustainable water purification
+                solutions. Since the company’s founding in 2020 and
+                incorporation in 2024, he has driven the company’s growth in
+                water treatment and chemical supply across the region. Under his
+                leadership, Winklink continues to focus on innovation,
+                professionalism, and community impact, ensuring that more people
+                gain access to clean and safe water.
               </p>
             </div>
           </div>

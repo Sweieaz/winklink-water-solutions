@@ -8,7 +8,8 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 config.autoAddCss = false;
 
 export const metadata = {
-  title: "WinkLink Water Solutions",
+  title: "WinkLink Water Solutions Ltd",
+  icons: "/images/logo1.png",
   description:
     "Supply and installation of water purification equipment in Kenya.",
 };
