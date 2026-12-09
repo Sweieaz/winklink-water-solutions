@@ -12,6 +12,9 @@ export const metadata = {
   icons: "/images/logo1.png",
   description:
     "Supply and installation of water purification equipment in Kenya.",
+  // icons: {
+  //   icon: "/favicon.ico",
+  // },
 };
 
 export default function RootLayout({

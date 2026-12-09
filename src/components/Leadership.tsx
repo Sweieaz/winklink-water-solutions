@@ -10,10 +10,14 @@ export default function Leadership() {
         </h2>
 
         <div className="mb-8">
-          <p className="font-primary text-base md:text-lg text-dark text-center ">
-            Winklink Water Solutions is guided by a leadership team committed to
-            improving water quality and access across Kenya and the wider East
-            African region.
+          <p className="font-primary text-base md:text-lg text-dark text-center lg:text-left">
+            Winklink Water Solutions Ltd is built on engineering expertise,
+            innovation, and a commitment to delivering quality water solutions.
+            The company&apos;s foundation, values, and long-term vision are
+            rooted in the entrepreneurial journey and leadership of its founder,
+            Eng. Charles Munala, whose dedication and technical experience
+            continue to drive the company&apos;s growth, operations, and
+            commitment to improving access to reliable water solutions.
           </p>
         </div>
         <div className="space-y-2 md:space-y-4">
@@ -28,21 +32,25 @@ export default function Leadership() {
             <div className="text-center lg:text-left max-w-3xl">
               <div className="border-b-2 border-orange-custom inline-block pb-1 mb-4">
                 <h3 className="text-xl font-primary font-semibold text-dark">
-                  Charles Munala
+                  Eng. Charles Munala
                 </h3>
                 <h4 className="font-primary font-semibold text-dark">
                   CEO & Founder
                 </h4>
               </div>
               <p className="text-dark font-primary leading-relaxed text-[15px] md:text-base">
-                Charles Munala leads Winklink Water Solutions with a clear
-                vision to deliver reliable and sustainable water purification
-                solutions. Since the company’s founding in 2020 and
-                incorporation in 2024, he has driven the company’s growth in
-                water treatment and chemical supply across the region. Under his
-                leadership, Winklink continues to focus on innovation,
-                professionalism, and community impact, ensuring that more people
-                gain access to clean and safe water.
+                Eng. Charles Munala is the Founder and Chief Executive Officer
+                of Winklink Water Solutions Ltd. He is a General Engineer with
+                experience in water treatment equipment supply, fabrication,
+                manufacturing, and installation. His entrepreneurial journey
+                began with supplying water treatment equipment, which gradually
+                grew into the fabrication and assembly of complete water
+                treatment machines. Through his engineering expertise, hands-on
+                experience, and commitment to quality, he has helped establish
+                Winklink as a company providing water equipment and solutions
+                across Kenya. His vision continues to drive the company&apos;s
+                growth and its commitment to improving access to reliable water
+                solutions.
               </p>
             </div>
           </div>
