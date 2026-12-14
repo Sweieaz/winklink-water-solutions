@@ -1,8 +1,11 @@
 export default function Leadership() {
   return (
-    <section id="leadership" className="py-10 md:py-25 bg-plant-green">
+    <section
+      id="leadership"
+      className="py-10 md:py-25 bg-light px-4 text-center"
+    >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
-        <h2 className="text-3xl font-primary mb-12 font-bold text-center text-orange-custom underline">
+        <h2 className="text-3xl font-bold text-primary font-secondary border-b-2 border-accent inline-block mb-8">
           Leadership
         </h2>
 

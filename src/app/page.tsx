@@ -3,16 +3,16 @@ import Contact from "@/components/Contact";
 import Hero from "@/components/Hero";
 import Leadership from "@/components/Leadership";
 import Products from "@/components/Products";
-import Services from "@/components/Services";
+import Solutions from "@/components/Solutions";
 
 export default function Home() {
   return (
     <main>
       <Hero />
-      <Services />
-      <Products />
+      <Solutions />
       <AboutUs />
       <Leadership />
+      <Products />
       <Contact />
     </main>
   );
