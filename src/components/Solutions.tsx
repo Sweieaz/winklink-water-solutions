@@ -4,11 +4,12 @@ export default function Solutions() {
   return (
     <section
       id="solutions"
-      className="py-10 md:py-25 pt-30  bg-light text-center px-4"
+      className="py-10 md:py-25 pt-30 bg-light text-center px-4"
     >
       <h2 className="text-3xl font-bold text-primary font-secondary border-b-2 border-accent inline-block mb-8">
         Our Solutions
       </h2>
+
       <p className="mt-4 text-gray-600 font-primary max-w-7xl mx-auto text-sm md:text-base">
         We take pride in working with leading technologies in water treatment
         and water purification to provide the highest possible water quality
@@ -16,16 +17,17 @@ export default function Solutions() {
         source and quality are:
       </p>
 
-      <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-6xl mx-auto ">
+      <div className="grid sm:grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-6xl mx-auto">
         {/* Card 1 */}
-        <div className="bg-white rounded-tr-3xl rounded-bl-3xl shadow-md overflow-hidden flex flex-col">
+        <div className="bg-white md:rounded-tr-3xl md:rounded-bl-3xl shadow-md overflow-hidden flex flex-col">
           <Image
             src="/images/chemical.jpg"
-            className="h-48 w-full object-cover"
+            className="w-full h-90 sm:h-95 md:h-100 lg:h-110 object-cover shrink-0"
             alt="Chemical treatment"
-            width={48}
-            height={48}
+            width={800}
+            height={450}
           />
+
           <div className="p-6 text-left">
             <h3 className="font-semibold text-base md:text-lg text-primary font-secondary">
               Chemical Treatment
@@ -41,17 +43,18 @@ export default function Solutions() {
           </div>
         </div>
 
-        {/* Card 2 (different layout example) */}
-        <div className="bg-secondary/45 rounded-tl-3xl rounded-br-3xl shadow-md overflow-hidden flex flex-col">
+        {/* Card 2 */}
+        <div className="bg-primary/45 md:rounded-tl-3xl md:rounded-br-3xl shadow-md overflow-hidden flex flex-col">
           <Image
             src="/images/filtration.jpg"
-            className="w-1/3 object-cover"
+            className="w-full h-90 sm:h-95 md:h-100 lg:h-110 object-cover shrink-0"
             alt="Filtration"
-            width={48}
-            height={48}
+            width={800}
+            height={450}
           />
+
           <div className="p-6 text-left">
-            <h3 className="font-semibold text-base md:text-lg text-primary font-secondary">
+            <h3 className="font-semibold text-base md:text-lg text-accent font-secondary">
               Filtration
             </h3>
             <p className="text-gray-600 mt-2 text-base font-primary">
@@ -66,16 +69,17 @@ export default function Solutions() {
         </div>
 
         {/* Card 3 */}
-        <div className="bg-secondary/45 rounded-tl-3xl rounded-br-3xl shadow-md overflow-hidden flex flex-col">
+        <div className="bg-primary/45 md:rounded-tl-3xl md:rounded-br-3xl shadow-md overflow-hidden flex flex-col">
           <Image
             src="/images/ro.jpg"
-            className="h-48 w-full object-cover"
+            className="w-full h-90 sm:h-95 md:h-100 lg:h-110 object-cover shrink-0"
             alt="Reverse Osmosis"
-            width={48}
-            height={48}
+            width={800}
+            height={450}
           />
+
           <div className="p-6 text-left">
-            <h3 className="font-semibold text-base md:text-lg text-primary font-secondary">
+            <h3 className="font-semibold text-base md:text-lg text-accent font-secondary">
               Reverse Osmosis
             </h3>
             <p className="text-gray-600 mt-2 text-base font-primary">
@@ -89,14 +93,15 @@ export default function Solutions() {
         </div>
 
         {/* Card 4 */}
-        <div className="bg-white rounded-tr-3xl rounded-bl-3xl shadow-md overflow-hidden flex flex-col">
+        <div className="bg-white md:rounded-tr-3xl md:rounded-bl-3xl shadow-md overflow-hidden flex flex-col">
           <Image
             src="/images/softener.jpg"
-            className="h-48 w-full object-cover"
+            className="w-full h-90 sm:h-95 md:h-100 lg:h-110 object-cover shrink-0"
             alt="Water Softeners"
-            width={48}
-            height={48}
+            width={800}
+            height={450}
           />
+
           <div className="p-6 text-left">
             <h3 className="font-semibold text-base md:text-lg text-primary font-secondary">
               Water Softeners

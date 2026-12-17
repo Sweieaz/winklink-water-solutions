@@ -13,7 +13,7 @@ export default function AboutUs() {
             <h4 className="text-lg font-primary font-bold mb-2 underline underline-offset-2 text-left">
               Company Overview
             </h4>
-            <p className="text-brown font-primary leading-relaxed mb-6 text-[15px] md:text-base">
+            <p className="text-brown font-primary leading-relaxed mb-6 text-[15px] md:text-base text-left">
               Winklink Water Solutions Ltd is a Kenyan-owned company established
               in 2018, specializing in water treatment, water equipment supply,
               and installation of water solutions. Based in Nairobi, the company
@@ -23,12 +23,12 @@ export default function AboutUs() {
               and services that meet the diverse water needs of homes,
               businesses, and communities.
             </p>
-            <div className="font-primary mt-6 text-[15px] md:text-base">
-              <h4 className="text-2xs font-primary font-bold mb-2 text-brown-green">
+            <div className="font-primary mt-6 text-[15px] md:text-base ">
+              <h4 className="text-lg font-primary font-bold mb-2 underline underline-offset-2 text-left">
                 Why choose us?
               </h4>
               <div className="text-brown font-primary leading-relaxed mb-6 text-[15px] md:text-base">
-                <p>
+                <p className="mb-4 text-left">
                   At Winklink Water Solutions, we believe that access to quality
                   water solutions plays an important role in improving everyday
                   life. We are committed to providing dependable water treatment
@@ -36,7 +36,7 @@ export default function AboutUs() {
                   tailored to our clients&apos; needs. Through our commitment to
                   quality, integrity, and reliable service, we aim to:
                 </p>
-                <ul className="list-disc pl-5 space-y-2 text-brown">
+                <ul className="list-disc pl-5 space-y-2 text-brown text-left">
                   <li>
                     Provide dependable water treatment equipment and solutions.
                   </li>
@@ -68,7 +68,7 @@ export default function AboutUs() {
                 Winklink Water Solutions is committed in providing the following
                 services;
               </p>
-              <ul className="list-disc list-inside mt-4 space-y-2 font-primary text-left ml-12 text-[15px] md:text-base">
+              <ul className="list-disc list-inside mt-4 space-y-2 font-primary text-left text-[15px] md:text-base">
                 <li>Water treatment plants designing and fabrication.</li>
                 <li>Automated water plants installation and servicing.</li>
                 <li>Stainless steel works and fabrications.</li>
@@ -85,16 +85,16 @@ export default function AboutUs() {
               <h4 className="text-lg font-primary font-bold mb-2 underline underline-offset-2 text-left">
                 Company Policy
               </h4>
-              <p className="text-brown font-primary leading-relaxed text-[15px] md:text-base">
+              <p className="text-brown font-primary leading-relaxed text-[15px] md:text-base text-left">
                 To improve people&apos;s lives by providing high-quality water
                 equipment and sustainable water solutions across Africa.
               </p>
             </div>
             <div>
-              <h4 className="text-2xs font-primary font-bold mb-2 text-brown-green">
+              <h4 className="text-lg font-primary font-bold mb-2 underline underline-offset-2 text-left">
                 Our Core Values
               </h4>
-              <div className="text-brown font-primary leading-relaxed text-[15px] md:text-base">
+              <div className="text-brown font-primary leading-relaxed text-[15px] md:text-base text-left">
                 <ul className="list-disc pl-5 space-y-2 text-brown">
                   <li>
                     Integrity: Building trust through honesty, transparency, and

@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className="w-full fixed top-0 left-0 z-50">
       <nav
         id="navbar"
-        className="mx-auto px-4 lg:px-8 py-4 flex items-center justify-between bg-white transition-shadow duration-300"
+        className="mx-auto px-4 lg:px-8 py-2 flex items-center justify-between bg-white transition-shadow duration-300"
       >
         <a className="flex items-center gap-1">
           <Image
@@ -25,7 +25,7 @@ export default function Navbar() {
             className="object-contain"
             priority
           />
-          <div className="text-secondary font-bold w-55 pt-1 font-secondary">
+          <div className="text-accent font-bold w-55 pt-1 font-secondary">
             <span className="block text-xl font-extrabold uppercase text-start tracking-wide ">
               Winklink Water
             </span>
@@ -41,7 +41,7 @@ export default function Navbar() {
             <li className="mr-10">
               <a
                 href="#home"
-                className=" hover:text-blue-500 transition text-secondary font-secondary text-xl"
+                className=" hover:text-blue-500 transition text-accent font-secondary text-xl "
               >
                 Home
               </a>
@@ -49,7 +49,7 @@ export default function Navbar() {
             <li className="mr-10">
               <a
                 href="#solutions"
-                className=" text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                className=" text-accent hover:text-blue-500 transition text-xl font-secondary"
               >
                 Our Solutions
               </a>
@@ -57,7 +57,7 @@ export default function Navbar() {
             <li className="relative mr-10">
               <button
                 onClick={() => setIsAboutOpen(!isAboutOpen)}
-                className="flex items-center gap-2 text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                className="flex items-center gap-2 text-accent hover:text-blue-500 transition text-xl font-secondary"
               >
                 About
                 <FontAwesomeIcon
@@ -74,7 +74,7 @@ export default function Navbar() {
                     <a
                       href="#about"
                       onClick={() => setIsAboutOpen(false)}
-                      className="block px-4 py-2 hover:bg-blue-100 text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                      className="block px-4 py-2 hover:bg-blue-100 text-accent hover:text-blue-500 transition text-xl font-secondary"
                     >
                       About Us
                     </a>
@@ -83,7 +83,7 @@ export default function Navbar() {
                     <a
                       href="#leadership"
                       onClick={() => setIsAboutOpen(false)}
-                      className="block px-4 py-2 hover:bg-blue-100 text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                      className="block px-4 py-2 hover:bg-blue-100 text-accent hover:text-blue-500 transition text-xl font-secondary"
                     >
                       Leadership
                     </a>
@@ -95,7 +95,7 @@ export default function Navbar() {
             <li className="mr-10">
               <a
                 href="#products"
-                className=" text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                className=" text-accent hover:text-blue-500 transition text-xl font-secondary"
               >
                 Our Products
               </a>
@@ -104,7 +104,7 @@ export default function Navbar() {
             <li>
               <a
                 href="#contact"
-                className=" text-secondary hover:text-blue-500 transition text-xl font-secondary"
+                className=" text-accent hover:text-blue-500 transition text-xl font-secondary"
               >
                 Contact Us
               </a>
@@ -113,18 +113,18 @@ export default function Navbar() {
         </div>
         <button
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="xl:hidden"
+          className="xl:hidden text-accent hover:text-blue-500 transition"
         >
           <FontAwesomeIcon icon={faBars} size="xl" />
         </button>
 
         {/* mobile menu */}
         <div
-          className={`fixed top-0 left-0 w-full h-full bg-linear-to-br from-blue-900 via-blue-600 to-blue-300 z-50  transform transition-transform duration-300 ease-in-out xl:hidden ${
+          className={`fixed top-0 left-0 flex-col items-center w-full h-full bg-linear-to-br from-secondary via-accent to-primary z-50  transform transition-transform duration-300 ease-in-out xl:hidden ${
             isMobileMenuOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
-          <div className="flex items-center mb-8 mt-4 mx-8 justify-between">
+          <div className="flex items-center  mb-8 mt-4 mx-8 justify-between">
             <a>
               <h1 className="text-xl sm:text-2xl md:text-3xl font-bold leading-tight font-secondary">
                 Winklink Water Solutions Ltd
@@ -158,12 +158,12 @@ export default function Navbar() {
             <li>
               <button
                 onClick={() => setIsAboutOpen(!isAboutOpen)}
-                className="flex items-center justify-between w-full text-dark transition text-xl font-secondary"
+                className="flex items-center  w-full text-dark transition text-xl font-secondary"
               >
                 About
                 <FontAwesomeIcon
                   icon={faChevronDown}
-                  className={`transition-transform duration-300 ${
+                  className={`transition-transform duration-300 pl-5  ${
                     isAboutOpen ? "rotate-180" : "rotate-0"
                   }`}
                 />

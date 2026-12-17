@@ -3,7 +3,7 @@ import TypingText from "./TypingEffect";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative h-screen text-white ">
+    <section id="home" className="relative min-h-screen text-white">
       {/* Background Image */}
       <div className="absolute inset-0 translate-y-20">
         <Image
@@ -16,12 +16,12 @@ export default function Hero() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col items-center md:items-start justify-center h-full text-center md:text-left px-4 md:pl-20">
+      <div className="relative z-10 flex flex-col items-center md:items-start min-h-screen py-20 sm:py-24 md:py-28 lg:py-32 px-4 md:px-20 text-center md:text-left">
         <h1 className="text-4xl md:text-5xl font-bold text-secondary leading-tight max-w-3xl font-secondary">
           WinkLink Water Solutions LTD
         </h1>
 
-        <p className="mt-6 text-lg max-w-2xl text-left text-secondary border-b border-secondary/10 pb-4 font-primary font-medium">
+        <p className="mt-6 text-lg max-w-2xl text-left text-secondary border-b border-secondary/10 pb-4 font-primary font-medium sm:pt-20">
           We deliver high-quality water purification solutions and professional
           installation services across Kenya, ensuring every drop is clean,
           safe, and reliable.
@@ -29,7 +29,7 @@ export default function Hero() {
 
         <TypingText text="Every drop counts..." />
 
-        <div className="mt-4 flex flex-row items-center md:items-start gap-8">
+        <div className="mt-4 flex flex-row items-center md:items-start gap-8 flex-wrap">
           {/* Save Water */}
           <div className="flex flex-col items-center text-center animate-[float_2s_ease-in-out_infinite]">
             <Image
@@ -72,7 +72,7 @@ export default function Hero() {
             </span>
           </div>
 
-          {/* water installation */}
+          {/* Water Installation */}
           <div className="flex flex-col items-center text-center animate-[float_3s_ease-in-out_infinite] [animation-delay:0.4s]">
             <Image
               src="/images/plumbing.png"
@@ -86,14 +86,13 @@ export default function Hero() {
             </span>
           </div>
         </div>
-        <button>
-          <a
-            href="#contact"
-            className="mt-8 inline-block font-primary font-bold  bg-white text-primary px-6 py-3 rounded-lg  hover:bg-secondary/10 hover:text-white transition"
-          >
-            Request a Quote
-          </a>
-        </button>
+
+        <a
+          href="#contact"
+          className="mt-8 inline-block font-primary font-bold bg-white text-primary px-6 py-3 rounded-lg hover:bg-secondary/10 hover:text-white transition"
+        >
+          Request a Quote
+        </a>
       </div>
     </section>
   );

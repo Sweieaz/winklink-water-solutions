@@ -10,7 +10,7 @@ export default function Leadership() {
         </h2>
 
         <div className="mb-8">
-          <p className="font-primary text-base md:text-lg text-dark text-center lg:text-left">
+          <p className="font-primary text-sm md:text-base text-dark text-center lg:text-left">
             Winklink Water Solutions Ltd is built on engineering expertise,
             innovation, and a commitment to delivering quality water solutions.
             The company&apos;s foundation, values, and long-term vision are
