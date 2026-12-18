@@ -2,10 +2,10 @@ export default function AboutUs() {
   return (
     <section
       id="about"
-      className="py-10 md:py-25 bg-secondary/45 pt-30 px-04 text-center"
+      className="py-10 md:py-25 bg-primary/45 pt-30 px-04 text-center"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
-        <h2 className="text-3xl font-bold text-primary font-secondary border-b-2 border-accent inline-block mb-8">
+        <h2 className="text-3xl font-bold text-accent font-secondary border-b-2 border-secondary-accent inline-block mb-8">
           About Us
         </h2>
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">

@@ -14,7 +14,7 @@ export default function Navbar() {
     <header className="w-full fixed top-0 left-0 z-50">
       <nav
         id="navbar"
-        className="mx-auto px-4 lg:px-8 py-2 flex items-center justify-between bg-white transition-shadow duration-300"
+        className="mx-auto px-4 lg:px-8 py-4 flex items-center justify-between bg-white transition-shadow duration-300"
       >
         <a className="flex items-center gap-1">
           <Image

@@ -30,11 +30,11 @@ export default function Leadership() {
             /> */}
             </div>
             <div className="text-center lg:text-left max-w-3xl">
-              <div className="border-b-2 border-orange-custom inline-block pb-1 mb-4">
-                <h3 className="text-xl font-primary font-semibold text-dark">
+              <div className="border-b-2 border-accent inline-block pb-1 mb-4">
+                <h3 className="text-xl font-primary font-semibold text-secondary-accent">
                   Eng. Charles Munala
                 </h3>
-                <h4 className="font-primary font-semibold text-dark">
+                <h4 className="font-primary font-semibold text-secondary-accent">
                   CEO & Founder
                 </h4>
               </div>
